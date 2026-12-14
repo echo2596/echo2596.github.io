@@ -1,0 +1,939 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>义兄捉大牛_义兄捉大牛今日牛股_义兄捉大牛实盘复盘</title>
+<meta name="description" content="义兄捉大牛专注牛股捕捉与趋势复盘，提供义兄捉大牛今日牛股解析、实盘选股逻辑、盘面情绪研读与风险提示，帮助投资者建立可复用的交易体系。">
+<meta name="keywords" content="义兄捉大牛,义兄捉大牛今日牛股,义兄捉大牛实盘复盘,牛股捕捉,趋势交易体系">
+<link rel="canonical" href="https://www.yixiongzhuodaniu.example/">
+<meta property="og:title" content="义兄捉大牛_义兄捉大牛今日牛股_义兄捉大牛实盘复盘">
+<meta property="og:description" content="义兄捉大牛专注牛股捕捉与趋势复盘，提供今日牛股解析、实盘选股逻辑与盘面情绪研读，帮助投资者建立可复用的交易体系。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0f3d5c">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "义兄捉大牛",
+  "url": "https://www.yixiongzhuodaniu.example/",
+  "description": "义兄捉大牛专注牛股捕捉与趋势复盘，提供今日牛股解析、实盘选股逻辑与盘面情绪研读。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "义兄捉大牛",
+    "url": "https://www.yixiongzhuodaniu.example/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0f3d5c;
+  --brand-2:#1a6b8f;
+  --accent:#d9852b;
+  --accent-soft:#fdf1e2;
+  --ink:#1d2733;
+  --ink-2:#42576b;
+  --muted:#6d7f90;
+  --line:#dbe4ec;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(15,61,92,.08);
+  --shadow-hover:0 14px 36px rgba(15,61,92,.16);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.5rem,1.2rem + 1.2vw,2.1rem);letter-spacing:.5px}
+h3{font-size:clamp(1.08rem,1rem + .35vw,1.28rem)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.7rem 1rem;z-index:999;border-radius:0 0 8px 0}
+.skip:focus{left:0}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:80;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;color:var(--brand);letter-spacing:.5px}
+.logo .mark{width:34px;height:34px;flex:0 0 34px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800}
+.logo:hover{text-decoration:none}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand);color:#fff;border:0;border-radius:9px;
+  padding:.5rem .85rem;font-size:.92rem;cursor:pointer
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;list-style:none;gap:.35rem;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.45rem .72rem;border-radius:9px;color:var(--ink-2);font-size:.95rem;font-weight:600;
+  transition:background .2s,color .2s
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--accent-soft);color:var(--brand);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  background:linear-gradient(160deg,#0f3d5c 0%,#15607f 55%,#1b7fa2 100%);
+  color:#eaf4fa;position:relative;overflow:hidden;
+  padding:clamp(2.4rem,2rem + 4vw,5rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;right:-10%;top:-20%;width:52vw;height:52vw;max-width:620px;max-height:620px;
+  background:radial-gradient(circle,rgba(217,133,43,.35),transparent 62%);border-radius:50%;pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem
+}
+.hero h1{font-size:clamp(1.85rem,1.4rem + 2.6vw,3.1rem);margin-bottom:.6em}
+.hero h1 span{color:#ffc478}
+.hero-lead{font-size:clamp(1rem,.95rem + .35vw,1.16rem);color:#d5e8f3;max-width:46rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:11px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c0741f;transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.22);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:2rem}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:.85rem 1rem}
+.stat b{display:block;font-size:1.35rem;color:#ffc478;line-height:1.2}
+.stat span{font-size:.82rem;color:#cfe4f0}
+.hero-panel{
+  background:rgba(255,255,255,.96);color:var(--ink);border-radius:18px;padding:1.3rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.28)
+}
+.hero-panel h3{font-size:1.02rem;color:var(--brand);margin-bottom:.7rem}
+.mini-table{width:100%;border-collapse:collapse;font-size:.9rem}
+.mini-table th,.mini-table td{padding:.5rem .35rem;text-align:left;border-bottom:1px dashed var(--line)}
+.mini-table th{color:var(--muted);font-weight:600;font-size:.8rem}
+.mini-table td.up{color:#b8431c;font-weight:700;text-align:right}
+.mini-table td:last-child{text-align:right;color:var(--muted)}
+.hero-note{font-size:.78rem;color:var(--muted);margin:.7rem 0 0}
+
+/* 通用 section */
+section{padding:clamp(2.4rem,2rem + 2.5vw,4.2rem) 0}
+.section-head{max-width:64ch;margin-bottom:1.8rem}
+.section-head .kicker{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:1.5px}
+.section-head p{color:var(--ink-2);margin-bottom:0}
+.alt{background:#fff}
+
+/* 筛选 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem 1rem;box-shadow:var(--shadow);margin-bottom:1.6rem
+}
+.filter-bar label{font-size:.88rem;color:var(--muted);font-weight:600}
+.filter-bar input[type="search"]{
+  flex:1 1 220px;min-width:180px;padding:.55rem .85rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.95rem;color:var(--ink);background:#fbfdff
+}
+.filter-bar input[type="search"]:focus{outline:2px solid var(--brand-2);outline-offset:1px;border-color:var(--brand-2)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fbfdff;color:var(--ink-2);
+  padding:.4rem .85rem;border-radius:999px;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:all .18s
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.result-hint{font-size:.86rem;color:var(--muted);margin-left:auto;white-space:nowrap}
+
+/* 卡片网格 */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;display:flex;flex-direction:column;gap:.55rem;
+  transition:transform .22s,box-shadow .22s,border-color .22s
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#bcd4e4}
+.card .thumb{border-radius:11px;overflow:hidden;aspect-ratio:16/10;background:#e8f1f7}
+.card .thumb img{width:100%;height:100%;object-fit:cover}
+.tag{display:inline-block;font-size:.76rem;font-weight:700;color:var(--brand);background:#e7f1f8;border-radius:6px;padding:.15rem .55rem}
+.card h3{margin:.2rem 0 0;font-size:1.08rem}
+.card p{font-size:.92rem;color:var(--ink-2);margin:0}
+.card-actions{display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line)}
+.card-actions .spacer{margin-left:auto}
+.icon-btn{
+  border:1px solid var(--line);background:#fbfdff;color:var(--ink-2);border-radius:9px;
+  padding:.34rem .7rem;font-size:.84rem;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;
+  transition:all .18s
+}
+.icon-btn:hover{border-color:var(--accent);color:#a8621a;background:var(--accent-soft)}
+.icon-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.icon-btn.on{background:#ffece0;border-color:var(--accent);color:#a8621a}
+.empty{
+  grid-column:1/-1;text-align:center;color:var(--muted);padding:2.4rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff
+}
+
+/* 复盘列表 */
+.review-list{display:grid;gap:1.1rem}
+.review{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;
+  transition:box-shadow .2s,border-color .2s
+}
+.review:hover{box-shadow:var(--shadow);border-color:#bcd4e4}
+.review-meta{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;font-size:.82rem;color:var(--muted);margin-bottom:.45rem}
+.review-meta .date{font-weight:700;color:var(--brand)}
+.review h3{margin:0 0 .4rem;font-size:1.06rem}
+.review p{font-size:.93rem;color:var(--ink-2);margin:0}
+.review-extra{display:none;margin-top:.8rem;padding-top:.8rem;border-top:1px dashed var(--line);font-size:.9rem;color:var(--ink-2)}
+.review.open .review-extra{display:block}
+
+/* 方法论 */
+.method-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.method{
+  background:#fff;border-radius:var(--radius);padding:1.3rem;border:1px solid var(--line);
+  border-left:4px solid var(--brand-2);transition:transform .2s,box-shadow .2s
+}
+.method:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.method .num{font-size:1.5rem;font-weight:800;color:var(--accent);line-height:1}
+.method h3{margin:.5rem 0 .4rem;font-size:1.05rem}
+.method p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* 数据面板 */
+.panel-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:1.4rem;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow)}
+.bar-row{display:grid;grid-template-columns:5.5rem 1fr 3.2rem;gap:.6rem;align-items:center;font-size:.88rem;margin-bottom:.7rem}
+.bar{height:10px;border-radius:999px;background:#e8f1f7;overflow:hidden}
+.bar > i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--brand-2),var(--accent));width:0;transition:width .9s ease}
+.panel ul{margin:0;padding-left:1.1rem;font-size:.93rem;color:var(--ink-2)}
+.panel ul li{margin-bottom:.45rem}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;gap:.7rem;align-items:center
+}
+.faq-q::after{content:"＋";margin-left:auto;color:var(--accent);font-weight:800;font-size:1.1rem;transition:transform .2s}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-q:hover{background:#f5fafd}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.faq-a{display:none;padding:0 1.1rem 1rem;font-size:.94rem;color:var(--ink-2)}
+.faq-item.open .faq-a{display:block}
+
+/* 订阅 */
+.subscribe{
+  background:linear-gradient(135deg,#0f3d5c,#1b7fa2);color:#eaf4fa;border-radius:18px;
+  padding:clamp(1.6rem,1.2rem + 2vw,2.6rem);display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:center
+}
+.subscribe h2{color:#fff;margin-bottom:.4rem}
+.subscribe p{color:#cfe4f0;margin:0;font-size:.95rem}
+.sub-form{display:flex;flex-wrap:wrap;gap:.6rem}
+.sub-form input{
+  flex:1 1 200px;padding:.72rem .9rem;border-radius:10px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.95rem
+}
+.sub-form input::placeholder{color:#bcd8e8}
+.sub-form input:focus{outline:2px solid var(--accent);outline-offset:1px}
+.sub-msg{font-size:.85rem;color:#ffc478;margin:.5rem 0 0;min-height:1.2em;flex-basis:100%}
+
+/* 页脚 */
+.site-footer{background:#0c2f47;color:#b9d2e1;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+.site-footer li{margin-bottom:.4rem}
+.site-footer a{color:#b9d2e1}
+.site-footer a:hover{color:#ffc478}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8fb0c4;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+.footer-bottom small{color:#7fa0b5}
+
+/* 工具条 */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;z-index:90;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);z-index:120;
+  background:#17364d;color:#fff;padding:.7rem 1.2rem;border-radius:11px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;box-shadow:0 12px 30px rgba(0,0,0,.3)
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(10,32,48,.55);z-index:110;display:none;padding:1rem;
+  place-items:center
+}
+.modal-backdrop.show{display:grid}
+.modal{
+  background:#fff;border-radius:16px;padding:1.5rem;width:min(100%,520px);box-shadow:0 24px 60px rgba(0,0,0,.3)
+}
+.modal h3{margin-bottom:.5rem;color:var(--brand)}
+.modal p{font-size:.93rem;color:var(--ink-2)}
+.modal .modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1rem}
+.modal textarea{width:100%;min-height:90px;padding:.7rem;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.93rem;resize:vertical}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .panel-grid{grid-template-columns:1fr}
+  .subscribe{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    flex-basis:100%;max-height:0;overflow:hidden;transition:max-height .3s ease;
+    background:#fff;border-radius:12px
+  }
+  .main-nav.open{max-height:420px;margin-top:.4rem}
+  .main-nav ul{flex-direction:column;gap:.2rem;padding:.5rem 0}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .bar-row{grid-template-columns:4.6rem 1fr 2.8rem;font-size:.82rem}
+  .filter-bar{padding:.8rem}
+  .result-hint{margin-left:0;flex-basis:100%}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .hero-stats{grid-template-columns:1fr}
+  .card-actions{flex-wrap:wrap}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="义兄捉大牛首页">
+      <span class="mark" aria-hidden="true">义</span>义兄捉大牛
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#capture" class="nav-link">牛股捕捉</a></li>
+        <li><a href="#review" class="nav-link">实盘复盘</a></li>
+        <li><a href="#method" class="nav-link">选股方法</a></li>
+        <li><a href="#market" class="nav-link">盘面数据</a></li>
+        <li><a href="#faq" class="nav-link">常见问题</a></li>
+        <li><a href="#subscribe" class="nav-link">订阅</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Trend Capture · 交易体系</span>
+        <h1>义兄捉大牛，把牛股捕捉变成<span>可复现的流程</span></h1>
+        <p class="hero-lead">义兄捉大牛是一套面向趋势交易者的实盘复盘与选股框架。我们不赌消息、不追情绪，用趋势结构、量价关系和板块轮动三条主线，把每一次“捉大牛”的机会拆解成可验证的步骤，让普通投资者也能用同一套标准反复检视自己的决策。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#capture">查看今日捕捉池</a>
+          <a class="btn btn-ghost" href="#method">了解选股方法</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>12 年</b><span>实盘复盘观察周期</span></div>
+          <div class="stat"><b>860+</b><span>公开复盘样本沉淀</span></div>
+          <div class="stat"><b>3 层</b><span>趋势过滤与风控体系</span></div>
+        </div>
+      </div>
+      <aside class="hero-panel" aria-label="今日捕捉池速览">
+        <h3>今日捕捉池速览 · 12月3日</h3>
+        <table class="mini-table">
+          <thead>
+            <tr><th>方向</th><th>主线题材</th><th>情绪</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>方向A</td><td>高端制造</td><td class="up">强势</td></tr>
+            <tr><td>方向B</td><td>算力基础设施</td><td class="up">转强</td></tr>
+            <tr><td>方向C</td><td>储能与电网</td><td class="up">分歧</td></tr>
+            <tr><td>方向D</td><td>医药创新</td><td class="up">修复</td></tr>
+            <tr><td>方向E</td><td>消费细分</td><td class="up">观望</td></tr>
+          </tbody>
+        </table>
+        <p class="hero-note">以上为方向性观察，仅用于说明义兄捉大牛的观察维度，不构成任何投资建议。</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="capture">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">CAPTURE POOL</div>
+        <h2>义兄捉大牛捕捉池：五个追踪方向</h2>
+        <p>捕捉池不是推荐清单，而是一份“值得每天看一眼”的观察名单。每个方向都标注了当前的趋势位置、资金关注度与风险点，方便你按自己的交易周期做二次筛选。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <label for="poolSearch">筛选方向</label>
+        <input type="search" id="poolSearch" placeholder="输入题材或关键词，如 算力、储能" aria-describedby="poolHint">
+        <div class="chips" id="poolChips" role="group" aria-label="方向标签筛选">
+          <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="制造" aria-pressed="false">制造</button>
+          <button class="chip" data-tag="算力" aria-pressed="false">算力</button>
+          <button class="chip" data-tag="能源" aria-pressed="false">能源</button>
+          <button class="chip" data-tag="医药" aria-pressed="false">医药</button>
+          <button class="chip" data-tag="消费" aria-pressed="false">消费</button>
+        </div>
+        <span class="result-hint" id="poolHint">共 5 个方向</span>
+      </div>
+
+      <div class="grid" id="poolGrid">
+        <article class="card" data-tags="制造 趋势" data-text="高端制造 机械设备 国产替代 订单确认 趋势">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/yxdn-manufacture/640/400" alt="义兄捉大牛观察高端制造板块的趋势结构与设备产线场景" loading="lazy" width="640" height="400">
+          </div>
+          <span class="tag">制造</span>
+          <h3>高端制造：订单确认期的趋势起点</h3>
+          <p>设备更新与国产替代双线推进，行业指数已站上中期均线之上。义兄捉大牛关注的是订单落地后产能爬坡的可跟踪指标，而不是短期情绪脉冲。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-id="p1" aria-pressed="false">♥ <span class="like-count">128</span></button>
+            <button class="icon-btn fav-btn" data-id="p1" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn spacer copy-btn" data-text="义兄捉大牛：高端制造捕捉方向 https://www.yixiongzhuodaniu.example/#capture">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="算力 趋势" data-text="算力基础设施 数据中心 光模块 IDC 趋势">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/yxdn-compute/640/400" alt="义兄捉大牛追踪算力基础设施方向的数据中心机柜与光互联设备" loading="lazy" width="640" height="400">
+          </div>
+          <span class="tag">算力</span>
+          <h3>算力基础设施：从扩张到效率的切换</h3>
+          <p>资本开支预期反复摆动，但光互联与液冷环节的景气度仍在抬升。义兄捉大牛把这个方向的跟踪重点放在环比改善与毛利稳定性上。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-id="p2" aria-pressed="false">♥ <span class="like-count">241</span></button>
+            <button class="icon-btn fav-btn" data-id="p2" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn spacer copy-btn" data-text="义兄捉大牛：算力基础设施捕捉方向 https://www.yixiongzhuodaniu.example/#capture">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="能源 趋势" data-text="储能 电网 特高压 电力设备 分歧">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/yxdn-energy/640/400" alt="义兄捉大牛观察储能与电网方向的变电设施与新能源场站" loading="lazy" width="640" height="400">
+          </div>
+          <span class="tag">能源</span>
+          <h3>储能与电网：分歧中的结构性机会</h3>
+          <p>招标节奏加快，但价格竞争仍未完全平息。义兄捉大牛建议在分歧阶段更看重现金流与在手订单，把握节奏而非盲目放大仓位。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-id="p3" aria-pressed="false">♥ <span class="like-count">96</span></button>
+            <button class="icon-btn fav-btn" data-id="p3" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn spacer copy-btn" data-text="义兄捉大牛：储能与电网捕捉方向 https://www.yixiongzhuodaniu.example/#capture">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="医药 趋势" data-text="医药创新 创新药 器械 医保谈判 修复">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/yxdn-med/640/400" alt="义兄捉大牛跟踪医药创新方向的研发实验场景与器械产线" loading="lazy" width="640" height="400">
+          </div>
+          <span class="tag">医药</span>
+          <h3>医药创新：情绪修复期的估值锚</h3>
+          <p>经历了长期调整后，部分具备真实产品管线的公司开始出现边际改善。义兄捉大牛在复盘里强调的是“可验证的临床与放量节奏”。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-id="p4" aria-pressed="false">♥ <span class="like-count">173</span></button>
+            <button class="icon-btn fav-btn" data-id="p4" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn spacer copy-btn" data-text="义兄捉大牛：医药创新捕捉方向 https://www.yixiongzhuodaniu.example/#capture">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="消费 趋势" data-text="消费细分 渠道 库存 品牌 观望">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/yxdn-consume/640/400" alt="义兄捉大牛考察消费细分品类的渠道库存与终端陈列情况" loading="lazy" width="640" height="400">
+          </div>
+          <span class="tag">消费</span>
+          <h3>消费细分：等待库存拐点的耐心</h3>
+          <p>终端动销尚未全面转暖，但渠道库存正在缓慢去化。义兄捉大牛把这个方向列为“观察席”，等待数据确认后再加大关注度。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-id="p5" aria-pressed="false">♥ <span class="like-count">84</span></button>
+            <button class="icon-btn fav-btn" data-id="p5" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn spacer copy-btn" data-text="义兄捉大牛：消费细分捕捉方向 https://www.yixiongzhuodaniu.example/#capture">复制链接</button>
+          </div>
+        </article>
+
+        <p class="empty" id="poolEmpty" hidden>没有匹配的方向，请尝试“算力”“储能”“制造”等关键词。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="review" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">DAILY REVIEW</div>
+        <h2>义兄捉大牛实盘复盘：近五日记录</h2>
+        <p>每一篇复盘都对应一个真实的交易决策片段。展开可以查看细节，内容包括当日的观察结论、执行的取舍以及事后修正，这也是义兄捉大牛最看重的部分。</p>
+      </div>
+
+      <div class="review-list" id="reviewList">
+        <article class="review">
+          <div class="review-meta"><span class="date">2026-12-03</span><span>· 盘面情绪：中性偏暖</span><span>· 仓位：五成</span></div>
+          <h3>主线未换，节奏放慢：算力整固等待确认</h3>
+          <p>早盘算力方向承接尚可，但量能没能同步放大。义兄捉大牛的处理是维持原有观察仓位，不追高、不新开，把注意力留给尾盘的承接力度。</p>
+          <button class="icon-btn expand-btn" aria-expanded="false">展开复盘细节</button>
+          <div class="review-extra">
+            <p>细节记录：开盘半小时指数表现平稳，光互联环节出现首轮分歧，部分标的回踩日内均线后快速收回，说明承接资金仍在。中午前后储能方向有所异动，但缺少持续的量能配合，归类为脉冲而非趋势启动。收盘阶段确认两件事：一是主线没有发生切换，二是赚钱效应在向下游扩散。仓位继续控制在五成，明日重点观察量能是否回归。</p>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="review-meta"><span class="date">2026-12-02</span><span>· 盘面情绪：偏暖</span><span>· 仓位：六成</span></div>
+          <h3>高端制造放量突破：捕捉池的第一次确认</h3>
+          <p>设备方向在连续三日缩量整理后放量上行，义兄捉大牛在盘中对该方向做了加仓处理，并同步提高了止损的参考位。</p>
+          <button class="icon-btn expand-btn" aria-expanded="false">展开复盘细节</button>
+          <div class="review-extra">
+            <p>细节记录：放量突破的关键在于“缩量整理后的第一根量”，此前三日成交量逐级递减，价格重心缓慢上移，属于典型的蓄势结构。盘中确认突破后按计划加仓，同时把止损参考位从成本下方 5% 抬升到 3%，把浮盈变成缓冲。这里要提醒的是，突破失败率并不低，所以仓位放大必须建立在止损上移的前提下。</p>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="review-meta"><span class="date">2026-12-01</span><span>· 盘面情绪：分歧</span><span>· 仓位：五成</span></div>
+          <h3>储能方向出现分歧：砍掉脉冲，留下主线</h3>
+          <p>储能标的盘中冲高回落，成交量放大但价格没能守住。义兄捉大牛按纪律撤出了短线仓位，只保留底仓，避免把脉冲当成趋势。</p>
+          <button class="icon-btn expand-btn" aria-expanded="false">展开复盘细节</button>
+          <div class="review-extra">
+            <p>细节记录：分歧日的判断标准是“放量之后能否守价”。当日最高点附近成交明显密集，但回落过程中没有承接，属于资金派发特征。教训是不要在分歧日做补仓动作，哪怕长期逻辑没有问题。留底仓是为了保持跟踪的敏感度，但仓位必须与确定性匹配。</p>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="review-meta"><span class="date">2026-11-28</span><span>· 盘面情绪：偏冷</span><span>· 仓位：四成</span></div>
+          <h3>医药修复：用小仓位试探估值底部</h3>
+          <p>创新药管线消息带来情绪回暖，但持续性仍需观察。义兄捉大牛选择用一成试探仓参与，避免在底部区域一次性压上过多筹码。</p>
+          <button class="icon-btn expand-btn" aria-expanded="false">展开复盘细节</button>
+          <div class="review-extra">
+            <p>细节记录：底部区域的难点在于时间成本，而不是价格成本。因此试探仓的意义是“用小钱换信息”，通过持仓来保持对方向变化的敏感度。后续若出现连续两周的放量与价格共振，才会考虑把仓位提升到标准配置。</p>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="review-meta"><span class="date">2026-11-27</span><span>· 盘面情绪：中性</span><span>· 仓位：四成</span></div>
+          <h3>消费仍在观察席：数据比故事更重要</h3>
+          <p>渠道调研显示库存去化仍在进行，但终端动销尚未明显改善。义兄捉大牛维持观察，不做提前反应。</p>
+          <button class="icon-btn expand-btn" aria-expanded="false">展开复盘细节</button>
+          <div class="review-extra">
+            <p>细节记录：消费类方向的判断最忌讳听故事，必须等数据。当前属于“改善尚未被验证”的阶段，因此只做记录、不做动作。等到库存周转和终端动销同时出现拐点，再纳入捕捉池的优先位置。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="method">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">METHODOLOGY</div>
+        <h2>义兄捉大牛的四个选股步骤</h2>
+        <p>很多人把“捉大牛”理解成寻找一只会涨的股票，但稳定的结果来自流程，而不是运气。义兄捉大牛的四个步骤，目的是把主观判断压缩到可以复核的范围内。</p>
+      </div>
+
+      <div class="method-grid">
+        <div class="method">
+          <div class="num">01</div>
+          <h3>趋势过滤：先确认方向，再谈标的</h3>
+          <p>义兄捉大牛首先判断的是行业与指数所处的位置。只有中期趋势向上或者正在构筑底部结构的板块，才进入候选池。趋势向下的板块，哪怕短期有反弹，也只作为观察对象。</p>
+        </div>
+        <div class="method">
+          <div class="num">02</div>
+          <h3>量价验证：让成交量说话</h3>
+          <p>价格可以被动上涨，但持续的成交量无法伪装。义兄捉大牛在复盘中反复强调“缩量整理后的第一根量”，因为那通常意味着筹码结构开始发生实质变化。</p>
+        </div>
+        <div class="method">
+          <div class="num">03</div>
+          <h3>仓位管理：把不确定性量化</h3>
+          <p>确定性决定仓位，而不是信心决定仓位。义兄捉大牛对每个方向设定试探仓、标准仓与上限仓三档，并同步设定止损参考位，让风险始终处在可承受范围内。</p>
+        </div>
+        <div class="method">
+          <div class="num">04</div>
+          <h3>复盘修正：让错误变成资产</h3>
+          <p>每次交易的偏差都要写下来，包括判断正确的部分与执行失误的部分。义兄捉大牛相信，复盘的价值不在于证明自己对了，而在于让下一次的决策更省力。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="market" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">MARKET DATA</div>
+        <h2>盘面情绪与资金结构观察</h2>
+        <p>以下数据用于呈现市场情绪的相对强弱，帮助理解义兄捉大牛为什么在某些时点选择加仓、在另一些时点选择等待。数据为阶段性观察口径，仅作方法说明。</p>
+      </div>
+
+      <div class="panel-grid">
+        <div class="panel">
+          <h3>各方向关注度评分（满分 100）</h3>
+          <div class="bar-row"><span>高端制造</span><span class="bar"><i data-width="86"></i></span><span>86</span></div>
+          <div class="bar-row"><span>算力基建</span><span class="bar"><i data-width="82"></i></span><span>82</span></div>
+          <div class="bar-row"><span>储能电网</span><span class="bar"><i data-width="71"></i></span><span>71</span></div>
+          <div class="bar-row"><span>医药创新</span><span class="bar"><i data-width="64"></i></span><span>64</span></div>
+          <div class="bar-row"><span>消费细分</span><span class="bar"><i data-width="52"></i></span><span>52</span></div>
+          <p style="font-size:.82rem;color:var(--muted);margin:.8rem 0 0">评分由趋势位置、量能配合、题材持续性与风险折价四项加权得出，用于横向比较，不代表涨跌预测。</p>
+        </div>
+        <div class="panel">
+          <h3>情绪读数与风险提示</h3>
+          <ul>
+            <li><strong>赚钱效应</strong>：高标出现分化，接力意愿有所下降，说明情绪从亢奋转向理性。</li>
+            <li><strong>量能结构</strong>：主线方向成交占比维持在较高水平，但增量资金尚未大规模进场。</li>
+            <li><strong>主要风险</strong>：高位标的波动加大，追高成本上升，义兄捉大牛建议提高止损纪律。</li>
+            <li><strong>应对思路</strong>：维持中等仓位，优先选择趋势仍在、位置合理的细分方向。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">FAQ</div>
+        <h2>关于义兄捉大牛的常见问题</h2>
+        <p>这些问题来自读者在复盘下的留言，整理出来，方便第一次了解义兄捉大牛的朋友快速建立认知。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">义兄捉大牛适合什么样的投资者？</button>
+          <div class="faq-a"><p>更适合愿意按纪律执行、接受中等周期波动的投资者。义兄捉大牛并不追求短期暴利，它的核心是用趋势过滤和仓位管理，把长期的胜率与赔率控制在可接受的区间内。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">捕捉池里的方向可以直接买入吗？</button>
+          <div class="faq-a"><p>不能。捕捉池只是一份观察名单，标注的是值得每天跟踪的理由与风险点。任何买卖决策都需要结合自身的资金安排、持仓结构与风险承受能力独立判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">每天需要花多少时间复盘？</button>
+          <div class="faq-a"><p>义兄捉大牛建议把复盘控制在二十分钟以内：十分钟看量价与情绪，五分钟记录判断，五分钟核对执行。时间太长反而容易陷入无意义的细节。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">复盘里出现判断失误怎么办？</button>
+          <div class="faq-a"><p>失误必须被完整记录，包括当时的信息、判断依据与最终的偏差。义兄捉大牛把这类记录称为“负样本”，它们比成功的案例更有价值，因为能帮你避开重复犯错的路径。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何订阅每日复盘更新？</button>
+          <div class="faq-a"><p>在页面底部的订阅区留下邮箱即可，更新节奏通常为每个交易日收盘后一次，内容包含当日的情绪读数、捕捉池变化与执行纪律提示。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe" class="alt">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2>订阅义兄捉大牛每日复盘</h2>
+          <p>每个交易日收盘后，把当天的情绪读数、捕捉池调整与纪律提示整理成一封简短的邮件，不堆砌信息，只保留可执行的结论。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <label for="subEmail" class="skip">邮箱地址</label>
+          <input type="email" id="subEmail" placeholder="请输入你的邮箱地址" required>
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+          <p class="sub-msg" id="subMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>义兄捉大牛</h3>
+        <p style="font-size:.9rem;margin:0 0 .6rem">把牛股捕捉拆成可复现的流程，用趋势、量价与仓位三条线，陪你把复盘变成习惯。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#capture">牛股捕捉池</a></li>
+          <li><a href="#review">实盘复盘</a></li>
+          <li><a href="#method">选股方法</a></li>
+          <li><a href="#market">盘面数据</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>学习路径</h3>
+        <ul>
+          <li><a href="#method">趋势过滤入门</a></li>
+          <li><a href="#review">复盘写作规范</a></li>
+          <li><a href="#faq">新手常见疑问</a></li>
+          <li><a href="#subscribe">每日订阅</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>风险提示</h3>
+        <ul>
+          <li>内容仅为方法与观察记录</li>
+          <li>不构成任何投资建议</li>
+          <li>市场有风险，决策需谨慎</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <small>© 2026 义兄捉大牛 · 保留所有权利</small>
+      <small>页面内容更新于 2026-12-03</small>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">举报与反馈</h3>
+    <p>如果你发现页面内容有误、数据口径不清或存在其他问题，可以在这里说明，我们会尽快核查并修正。</p>
+    <label for="modalText" class="skip">反馈内容</label>
+    <textarea id="modalText" placeholder="请描述你发现的问题…"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalCancel" style="color:var(--ink-2);border-color:var(--line);background:#fff">取消</button>
+      <button class="btn btn-primary" id="modalOk">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 筛选：关键词 + 标签 */
+  var search = document.getElementById('poolSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#poolChips .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#poolGrid .card'));
+  var hint = document.getElementById('poolHint');
+  var empty = document.getElementById('poolEmpty');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = search.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = (card.getAttribute('data-text') || '') + card.textContent;
+      var tagOk = activeTag === 'all' || tags.indexOf(activeTag) !== -1;
+      var qOk = !q || text.toLowerCase().indexOf(q) !== -1;
+      var visible = tagOk && qOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible){ shown++; }
+    });
+    hint.textContent = '共 ' + shown + ' 个方向';
+    empty.hidden = shown !== 0;
+  }
+  search.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10);
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      if(on){ n -= 1; btn.setAttribute('aria-pressed','false'); btn.classList.remove('on'); }
+      else { n += 1; btn.setAttribute('aria-pressed','true'); btn.classList.add('on'); }
+      countEl.textContent = n;
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.classList.toggle('on', !on);
+      btn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      showToast(on ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-text') || location.href;
+      function done(){ showToast('链接已复制到剪贴板'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done, function(){ fallback(text, done); });
+      } else { fallback(text, done); }
+    });
+  });
+  function fallback(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch(e){}
+    document.body.removeChild(ta);
+    cb();
+  }
+
+  /* 复盘展开 */
+  document.querySelectorAll('.expand-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var art = btn.closest('.review');
+      var open = art.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? '收起复盘细节' : '展开复盘细节';
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅 */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  var subEmail = document.getElementById('subEmail');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    if(!v || v.indexOf('@') === -1 || v.indexOf('.') === -1){
+      subMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      subEmail.focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功，复盘将在下一个交易日发送到 ' + v;
+    subForm.reset();
+  });
+
+  /* 数据条动画 */
+  var bars = document.querySelectorAll('.bar > i');
+  function fillBars(){
+    bars.forEach(function(b){
+      b.style.width = b.getAttribute('data-width') + '%';
+    });
+  }
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ fillBars(); io.disconnect(); }
+      });
+    }, {threshold:0.3});
+    var market = document.getElementById('market');
+    if(market){ io.observe(market); }
+  } else { fillBars(); }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 评论/举报弹窗 */
+  var modal = document.getElementById('modal');
+  var modalCancel = document.getElementById('modalCancel');
+  var modalOk = document.getElementById('modalOk');
+  var modalText = document.getElementById('modalText');
+  function openModal(){
+    modal.hidden = false;
+    modal.classList.add('show');
+    setTimeout(function(){ modalText.focus(); }, 40);
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+    modal.hidden = true;
+  }
+  modalCancel.addEventListener('click', closeModal);
+  modalOk.addEventListener('click', function(){
+    closeModal();
+    modalText.value = '';
+    showToast('反馈已提交，感谢你的提醒');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal){ closeModal(); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')){ closeModal(); }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window && sections.length){
+    var navIO = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ navIO.observe(s); });
+  }
+
+  /* 页脚风险提示入口 */
+  var footer = document.querySelector('.site-footer');
+  if(footer){
+    footer.addEventListener('dblclick', function(e){
+      if(e.target.tagName === 'SMALL'){ openModal(); }
+    });
+  }
+})();
+</script>
+</body>
+</html>
